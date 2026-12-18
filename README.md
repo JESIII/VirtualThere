@@ -15,7 +15,9 @@ Help me recoup the vibe coding costs with Ethereum:
 0x2D8BDeC4ba9FCd04340BC73bfD7d2D5dB41D0087  
 <img width="197" height="197" alt="image" src="https://github.com/user-attachments/assets/7b90fe4d-3dc1-458f-ad63-fcf98ca385ef" />
 
-Or [buy me a coffee](https://buymeacoffee.com/zirjohn).
+Or buy me a coffee:
+
+[<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="217" />](https://buymeacoffee.com/zirjohn)
 
 
 | Component | Executable | What it does |
